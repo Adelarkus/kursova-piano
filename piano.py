@@ -41,7 +41,7 @@ KBW, KBH = 28, 82
 KOFF     = 3
 PIANO_X  = 400 - (len(WHITE_NOTES) * KW) // 2
 
-def beep(freq, dur=180):
+defff beep(freq, dur=180):
     threading.Thread(target=winsound.Beep, args=(freq, dur), daemon=True).start()
 
 def darker(color, f=0.85):
